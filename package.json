@@ -1,0 +1,13 @@
+{
+  "name": "fullstack-vitamin08",
+  "private": true,
+  "workspaces": [
+    "vitamin08"
+  ],
+  "scripts": {
+    "dev": "npm --prefix vitamin08 run dev",
+    "build": "npm --prefix vitamin08 run build",
+    "start": "npm --prefix vitamin08 run start",
+    "lint": "npm --prefix vitamin08 run lint"
+  }
+}
